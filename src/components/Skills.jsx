@@ -7,9 +7,9 @@ import SkillCard from "./SkillCard";
 
 const skillItem = [
     {
-      imgSrc: '/images/figma.svg',
-      label: 'Figma',
-      desc: 'Design tool'
+     imgSrc: '/images/python.png',
+     label: 'Python',
+     desc: 'Programming Language'
     },
     {
       imgSrc: '/images/css3.svg',
@@ -20,11 +20,6 @@ const skillItem = [
       imgSrc: '/images/javascript.svg',
       label: 'JavaScript',
       desc: 'Interaction'
-    },
-    {
-      imgSrc: '/images/mongodb.svg',
-      label: 'MongoDB',
-      desc: 'Database'
     },
     {
       imgSrc: '/images/react.svg',
