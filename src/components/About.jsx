@@ -6,7 +6,7 @@
 const aboutItems = [
     {
         label: 'Project done',
-        number: 3
+        number: 5
     },
     {
         label: 'Years of experience',
